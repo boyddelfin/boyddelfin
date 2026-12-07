@@ -1,5 +1,16 @@
 # Boyd Delfin
 
+### Key Skills:
+
+- 🌐 Web Development
+- ⚡ Website Optimization
+- 📧 Email Marketing
+- 🎨 Graphic Design
+- 🔍 Search Engine Optimization (SEO)
+- 📱 Social Media Marketing
+- 🧪 Quality Assurance (QA)
+- ⏱️ Time Management
+
 ---
 
 ### 🛠️ Tech Stack & Tools
