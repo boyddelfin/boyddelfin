@@ -4,7 +4,7 @@
 
 ### 🛠️ Tech Stack & Tools
 
-**Web Development**
+**Web Development:**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -17,12 +17,12 @@
 ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 
-**Javascript Frameworks**
+**Javascript Frameworks:**
 
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-**CSS Frameworks**
+**CSS Frameworks:**
 
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
@@ -36,7 +36,7 @@
 
 ---
 
-### 📊 GitHub Activity
+### 📊 GitHub Activity:
 
 ![Profile Views](https://komarev.com/ghpvc/?username=itsmeboyd&color=blue&style=flat-square)
 ![GitHub Commits](https://img.shields.io/github/commit-activity/m/itsmeboyd/itsmeboyd?style=flat-square)
