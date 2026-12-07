@@ -13,7 +13,7 @@
 
 ---
 
-## 💼 Work Experience
+## Work Experience
 
 - **Technical Specialist** | `Nov 2022 – Jun 2026`
 - **WordPress Developer** | `Aug 2020 – Jul 2022`
